@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1a1a2e;
+  font-family: Arial, sans-serif;
+}
+
+#app {
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+#plateau {
+  display: grid;
+  grid-template-columns: repeat(4, 120px);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+#infos {
+  color: #ccc;
+  font-size: 1.1rem;
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
