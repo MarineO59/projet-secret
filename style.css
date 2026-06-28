@@ -37,3 +37,21 @@ h1 {
   gap: 30px;
   justify-content: center;
 }
+
+.carte { 
+  width: 120px;
+  height: 120px;
+  background-color: #16213e;
+  border: 2px solid #0f3460;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3rem;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.carte:hover {
+  transform: scale(1.05);
+}
